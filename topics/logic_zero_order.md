@@ -73,7 +73,7 @@ Usually, propositions are bound to single-letter variables, and connectives are 
 | $A \equiv B$ | Definition | $A$ is defined as $B$ |
 | $A \leftrightarrow B$ | Equals* | $A$ equals $B$ |
 
-*Technically, this is an "If and only If" (IFF) statement, which is botht a bidirectional implication, as well as a form of equality.
+*Technically, this is an "If and only If" (IFF) statement, which is both a bidirectional implication, as well as a form of equality.
 
 ---
 

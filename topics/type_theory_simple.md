@@ -11,6 +11,10 @@ $$
 $$
 > "Double" depends on a natural number, n, and is a natural number. It is defined as adding n to n.
 
+The two primitives of simple type theory are _values_ ($n$ and $\text{Double}$ above), and _types_ that describe those values ($\mathbb{N}$).
+
+For the safety of the residents, local law strictly prohibits types that depend on values, and many neighborhoods outlaw any sort of formulas in types entirely. This additionally prohibits functions from returning types.
+
 Nowadays, the local economy thrives on mainstream programming languages, which use simple type theory to catch various programming errors before the software is even run! For example, without having to test the following code, we know it's wrong because the type passed in isn't a number:
 
 ```lean4
@@ -37,7 +41,7 @@ Additionally, there are 3 main times that the type system can be specified:
 
 **Weakly typed languages** let the compiler both infer and validate typing when the program is packaged. This is inherently weaker, because the same party is specifying and verifying the software.
 
-**Dynamically typed languages** let the compiler both infer and validate tying when the program is run - these are more rare as they come with runtime overhead, but they can solve classes of the others cannot.
+**Dynamically typed languages** let the compiler both infer and validate tying when the program is run - these are more rare as they come with runtime overhead, but they can solve classes of problems the others cannot.
 
 ---
 
