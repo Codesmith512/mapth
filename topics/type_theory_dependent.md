@@ -7,8 +7,8 @@ rigor: city
 The city of dependent type theory is relatively new. It's distinct culture stems from its role as a melting pot as more and more people from other fields have moved here to study in the college of machine verification. Dependent type theory has the same primitives and world view as simple type theory, except that it's constitution preserves the ability for values and types to freely mix as a fundamental right.
 
 Notation-wise, this gives the local language two additional symbols:
-- $\Pi A \rightarrow B$ is a function that takes a value and returns a type
-- $\Sigma A, A \rightarrow B$ is a pair of elements where $B$ is allowed to depend on the value of $A$
+- $\Pi (a : A) \rightarrow B$ is a function that takes a value $a$ of type $A$ and returns a type
+- $\Sigma A, A \rightarrow B$ is a pair of elements where the type of the second elemment ($B$) is allowed to depend on the value of ($A$)
 
 Additionally, it means that structure definitions in dependent languages can themselves take a parameter.
 
@@ -45,7 +45,7 @@ funciton play  (pets : safe_pets) { ... }
 function sleep (pets : safe_pets) { ... }
 ```
 
-Again, because dependent type theory lets values and types freely mix, `safety_check` can appear both as a value in an if-statement (where it gets executed) or as the type of an argument (that asserts it would evaluate to a particular value if it was hypothetically run). `safe_pets` then represents a pair of pets and proof that `safety_check` is true for that specific set of pets. Because the type of the second element in the pair depends on the value of the first, it's a dependent pair $\Sigma$.
+Again, because dependent type theory lets values and types freely mix, `safety_check` can appear both as a value in an if-statement (where it gets executed) or as the type of an argument (that asserts it would evaluate to a particular value if it was hypothetically run). `safe_pets` then represents a pair of pets and proof that `safety_check` is true for _that specific_ set of pets. Because the type of the second element in the pair depends on the value of the first, it's a dependent pair $\Sigma$.
 
 ## Curry Howard Isomorphism
 
