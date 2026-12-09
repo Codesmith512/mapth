@@ -1,0 +1,42 @@
+<svg width="450" height="181" viewBox="0 0 450 181" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_32_2" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="50" y="0" width="141" height="181">
+<rect x="52.0037" y="1.5" width="137" height="178" rx="17.5" fill="#D9D9D9" stroke-width="3" stroke="black"/>
+</mask>
+<g mask="url(#mask0_32_2)">
+<rect x="50.5037" y="80" width="140" height="101" fill="#3D1A12"/>
+</g>
+<rect x="52.5037" y="62" width="135" height="19" fill="#D9D9D9"/>
+<rect x="52.0037" y="1.5" width="137" height="178" rx="17.5" stroke-width="3" stroke="black"/>
+<path d="M52.0036 51C52.0036 51 1.50372 41 2.00369 81C2.50366 121 52.0036 137.5 52.0036 137.5" stroke-width="4" stroke="black"/>
+<ellipse cx="79.0037" cy="113.5" rx="3.5" ry="4.5" fill="#D9D9D9"/>
+<ellipse cx="124.004" cy="154.5" rx="3.5" ry="4.5" fill="#D9D9D9"/>
+<ellipse cx="176.004" cy="95.5" rx="3.5" ry="4.5" fill="#D9D9D9"/>
+<ellipse cx="168.004" cy="144" rx="2.5" ry="3" fill="#D9D9D9"/>
+<ellipse cx="142.004" cy="112" rx="2.5" ry="3" fill="#D9D9D9"/>
+<ellipse cx="124.004" cy="144" rx="2.5" ry="3" fill="#D9D9D9"/>
+<ellipse cx="124.004" cy="121" rx="2.5" ry="3" fill="#D9D9D9"/>
+<ellipse cx="123.004" cy="93" rx="1.5" ry="2" fill="#D9D9D9"/>
+<ellipse cx="72.0037" cy="167.5" rx="3.5" ry="4.5" fill="#D9D9D9"/>
+<ellipse cx="94.0037" cy="138" rx="2.5" ry="3" fill="#D9D9D9"/>
+<ellipse cx="79.0037" cy="103" rx="2.5" ry="3" fill="#D9D9D9"/>
+<mask id="mask1_32_2" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="259" y="0" width="141" height="181">
+<rect x="261.004" y="1.5" width="137" height="178" rx="17.5" fill="#D9D9D9" stroke-width="3" stroke="black"/>
+</mask>
+<g mask="url(#mask1_32_2)">
+<rect x="259.504" y="39" width="140" height="142" fill="#3D1A12"/>
+</g>
+<rect x="261.504" y="21" width="135" height="19" fill="#D9D9D9"/>
+<rect x="261.004" y="1.5" width="137" height="178" rx="17.5" stroke-width="3" stroke="black"/>
+<path d="M398.004 51C398.004 51 448.504 41 448.004 81C447.504 121 398.004 137.5 398.004 137.5" stroke-width="4" stroke="black"/>
+<ellipse cx="371.004" cy="113.5" rx="3.5" ry="4.5" fill="#D9D9D9"/>
+<ellipse cx="326.004" cy="154.5" rx="3.5" ry="4.5" fill="#D9D9D9"/>
+<ellipse cx="274.004" cy="95.5" rx="3.5" ry="4.5" fill="#D9D9D9"/>
+<ellipse cx="295.004" cy="147" rx="2.5" ry="3" fill="#D9D9D9"/>
+<ellipse cx="287.004" cy="71" rx="2.5" ry="3" fill="#D9D9D9"/>
+<ellipse cx="326.004" cy="138" rx="2.5" ry="3" fill="#D9D9D9"/>
+<ellipse cx="357.004" cy="141" rx="2.5" ry="3" fill="#D9D9D9"/>
+<ellipse cx="306.004" cy="52" rx="1.5" ry="2" fill="#D9D9D9"/>
+<ellipse cx="382.004" cy="165.5" rx="3.5" ry="4.5" fill="#D9D9D9"/>
+<ellipse cx="335.004" cy="97" rx="2.5" ry="3" fill="#D9D9D9"/>
+<ellipse cx="350.004" cy="62" rx="2.5" ry="3" fill="#D9D9D9"/>
+</svg>

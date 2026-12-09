@@ -24,7 +24,7 @@ a[href] > rect {
             <a href="./topics/logic_higher_order.html"><rect opacity="0.5" x="1182" y="1666" width="397" height="238" fill="#CC2288"/></a>
             <a href="./topics/logic_first_order.html"><rect opacity="0.5" x="1164" y="1220" width="397" height="238" fill="#CC2288"/></a>
             <a href="./topics/logic_zero_order.html"><rect opacity="0.5" x="1692" y="1269" width="397" height="211" fill="#CC2288"/></a>
-            <a ><rect opacity="0.5" x="1692" y="766" width="397" height="238" fill="#CC2288"/></a>
+            <a href="./topics/geometry_euclidean.html"><rect opacity="0.5" x="1692" y="766" width="397" height="238" fill="#CC2288"/></a>
             <a href="./topics/geometry_origami.html"><rect opacity="0.5" x="1582" y="528" width="397" height="238" fill="#CC2288"/></a>
             <a ><rect opacity="0.5" x="2669" y="603" width="319" height="182" fill="#CC2288"/></a>
             <a href="./topics/naive_set_theory.html"><rect opacity="0.5" x="2199" y="1220" width="337" height="238" fill="#CC2288"/></a>
