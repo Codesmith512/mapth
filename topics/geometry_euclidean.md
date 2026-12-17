@@ -1,13 +1,13 @@
 ---
 title: euclidean geometry
 area: pure geometry
-rigor: village
+rigor: city
 ---
 
 The village of Euclidean Geometry lies in the planes of pure geometry. The founder and first mayor of this village is Euclid, though back when the village was first founded it was simply called "geometry" as it was thought to be the only system. Nowadays, the people who live here are aware of several other geometric systems, but they choose to focus on "flat" problems, breaking them into 
 
-- Points
-- Lines and Segments
+- Points (locations) and Vectors (directions)
+- Lines (location and direction) and Segments (location and location)
 - Angles between lines
 
 These elements (formalized in ~20 axioms) are the most basic building blocks of Euclidean Geometry, which makes it a field of pure geometry as there are no numbers involved. For example, given these two mugs of root beer:
@@ -18,7 +18,7 @@ As a field of pure geometry, locals can figure out "_when_ does the mug on the r
 
 The local economy of pure geometry revolves around tourism, where students often come to visit to learn the first bits of proof theory since it's more tangible than other fields, as well as hard engineering where the locals partner with [logisticians](./logic_zero_order.md) to build SAT solvers for Computer Aided Design (CAD) and Machining (CAM) programs.
 
-This village has a large rivalry with the village of Cartesian Geometry across number theory range, where the primitives are assigned numeric representations, leading to analytic geometry.
+This village has a large (but friendly) rivalry with the village of Cartesian Geometry across number theory range, where the primitives are assigned numeric representations, leading to analytic geometry.
 
 ## Other Types of Geometry
 
